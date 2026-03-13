@@ -1,0 +1,73 @@
+# ==========================
+# DADOS (não versionar!)
+# ==========================
+data/raw/**/*.xlsx
+data/raw/**/*.xls
+data/raw/**/*.csv
+data/raw/**/*.zip
+data/raw/**/*.shp
+data/raw/**/*.dbf
+data/raw/**/*.shx
+data/raw/**/*.prj
+data/processed/**/*.csv
+data/processed/**/*.parquet
+data/outputs/**/*.csv
+
+# ==========================
+# POWER BI
+# ==========================
+*.pbix
+*.pbit
+
+# ==========================
+# CREDENCIAIS
+# ==========================
+.env
+*.key
+*.pem
+
+# ==========================
+# PYTHON
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+
+# ==========================
+# JUPYTER
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# OS
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================
+# MANTER PASTAS VAZIAS
+# ==========================
+!data/raw/itbi/.gitkeep
+!data/raw/iptu/.gitkeep
+!data/raw/geosampa/.gitkeep
+!data/raw/ibge/.gitkeep
+!data/processed/.gitkeep
+!data/outputs/.gitkeep
+!tests/.gitkeep
